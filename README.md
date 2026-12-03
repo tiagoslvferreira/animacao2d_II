@@ -18,13 +18,25 @@ Pixie é uma pequena fadinha guardiã da floresta, curiosa, energética e um pou
 | **Hit** | A personagem reage ao receber um golpe, realizando um movimento brusco de recuo e acontece uma retração das asas e deslocamento do corpo para trás. |
 | **Dead** | Pixie perde a sustentação no ar e cai lentamente, com as asas perdendo movimento e o corpo assumindo uma pose de derrota até permanecer imóvel. |
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Animação | Sprites | Repete |
+|----------|---------|--------|
+| **Idle 1** | 4 | Sim
+| **Idle 2** | Animação alternativa em que Pixie demonstra curiosidade, movimentando a cabeça, observando os arredores e fazendo pequenos gestos com as mãos e asas. |
+| **Walk** | Caminhada leve e delicada, com alternância das pernas, movimentação dos braços e pequenas oscilações das asas. A personagem mantém a varinha em uma das mãos. |
+| **Run** | Corrida acelerada, com maior inclinação do tronco, braços em movimento e asas batendo rapidamente para acompanhar o deslocamento. |
+| **Jump** | Pixie realiza um pequeno salto impulsionado pelas asas, com antecipação através da flexão do corpo, seguida de elevação, suspensão no ar e aterrissagem. |
+| **Attack** | Pixie posiciona a varinha mágica à sua frente e realiza um movimento de preparação antes de atacar. O bastão e a estrela na ponta da varinha crescem progressivamente e ataca. |
+| **Hit** | A personagem reage ao receber um golpe, realizando um movimento brusco de recuo e acontece uma retração das asas e deslocamento do corpo para trás. |
+| **Dead** | Pixie perde a sustentação no ar e cai lentamente, com as asas perdendo movimento e o corpo assumindo uma pose de derrota até permanecer imóvel. |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Especificação | Detalhe |
 |---------------|---------|
-| Taxa de quadros | 24 FPS |
-| Resolução | 1920 × 1080 px |
+| Taxa de quadros | 12 FPS |
+| Resolução | 256 x 256 px |
 | Proporção | 16:9 |
 | Estilo | Cartoon / Fantasia |
 | Personagem | Pixie |
+| Formato | Spritesheet |
 | Elemento mágico | Varinha com estrela na ponta |
 | Animações em loop | Idle 1, Idle 2, Walk e Run |
 | Animações de ação única | Jump, Attack, Hit e Dead |
