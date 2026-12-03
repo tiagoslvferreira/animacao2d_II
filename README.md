@@ -48,3 +48,27 @@ Pixie é uma pequena fadinha guardiã da floresta, curiosa, energética e um pou
 
 # Sprites Finais
 
+
+<img width="1920" height="1080" alt="Animação 2D II (9)" src="https://github.com/user-attachments/assets/2ee4b857-db6d-45d3-aea9-4de21da7b591" />
+
+
+<img width="1920" height="1080" alt="Animação 2D II (8)" src="https://github.com/user-attachments/assets/36aef273-3225-4019-9e7c-1cd78ddd7fdf" />
+
+
+<img width="1920" height="1080" alt="Animação 2D II (7)" src="https://github.com/user-attachments/assets/0c11fbc0-dbf7-4415-af98-a3503dffb7f7" />
+
+
+<img width="1920" height="1080" alt="Animação 2D II (6)" src="https://github.com/user-attachments/assets/6ca8212b-4d14-4983-9ae2-9ef626d4702f" />
+
+
+<img width="1920" height="1080" alt="Animação 2D II (5)" src="https://github.com/user-attachments/assets/fc1f70c3-6fe9-4df1-98d1-b302a751c466" />
+
+
+<img width="1920" height="1080" alt="Animação 2D II (4)" src="https://github.com/user-attachments/assets/ec8f5416-b92c-4400-afde-96f475ed0181" />
+
+<img width="1920" height="1080" alt="Animação 2D II (2)" src="https://github.com/user-attachments/assets/befb876f-5327-413a-ab5d-504b9c73baf0" />
+
+
+<img width="1920" height="1080" alt="Animação 2D II (3)" src="https://github.com/user-attachments/assets/db1f4a6d-6864-4b27-a717-fbc1ac37671f" />
+
+<img width="1920" height="1080" alt="Animação 2D II (1)" src="https://github.com/user-attachments/assets/d9561ea7-faae-4538-a01a-9288fa052c05" />
