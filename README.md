@@ -22,7 +22,7 @@ Pixie é uma pequena fadinha guardiã da floresta, curiosa, energética e um pou
 |----------|---------|--------|
 | **Idle 1** | 4 | Sim |
 | **Idle 2** | 4 | Sim |
-| **Walk** | 6 | Sim |
+| **Walk** | 12 | Sim |
 | **Run** | 6 | Sim |
 | **Jump** | 7 | Não
 | **Attack** | 7 | Não |
