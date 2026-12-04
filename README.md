@@ -66,6 +66,7 @@ Pixie é uma pequena fadinha guardiã da floresta, curiosa, energética e um pou
 
 <img width="1920" height="1080" alt="Animação 2D II (4)" src="https://github.com/user-attachments/assets/ec8f5416-b92c-4400-afde-96f475ed0181" />
 
+
 <img width="1920" height="1080" alt="Animação 2D II (10)" src="https://github.com/user-attachments/assets/a8109fc6-6605-4c8f-9698-9d0fa3d1144e" />
 
 <img width="1920" height="1080" alt="Animação 2D II (2)" src="https://github.com/user-attachments/assets/befb876f-5327-413a-ab5d-504b9c73baf0" />
